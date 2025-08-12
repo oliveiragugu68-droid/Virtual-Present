@@ -1,72 +1,82 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Presente Especial</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap');
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presente Especial</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
 
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Rajdhani', sans-serif;
-      color: #fff;
-      background: linear-gradient(135deg, #1a1a2e, #16213e);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background-image: url('https://i.imgur.com/F6n0pQt.jpeg'); /* Imagem estilo Arcane */
-      background-size: cover;
-      background-position: center;
-    }
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, #0d0d0d, #1e1e2f);
+            color: #fff;
+            text-align: center;
+        }
 
-    h1 {
-      font-size: 3rem;
-      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
-      margin-bottom: 20px;
-      color: #ff4081;
-    }
+        header {
+            padding: 20px;
+            background: rgba(255, 0, 102, 0.1);
+            border-bottom: 2px solid #ff0066;
+        }
 
-    .video-container {
-      width: 80%;
-      max-width: 800px;
-      margin-bottom: 20px;
-    }
+        h1 {
+            color: #ff0066;
+            font-size: 2.5em;
+            text-shadow: 0 0 10px #ff66a3;
+        }
 
-    iframe {
-      width: 100%;
-      height: 450px;
-      border-radius: 10px;
-      border: none;
-      box-shadow: 0 0 20px rgba(0,0,0,0.8);
-    }
+        .video-container {
+            margin: 30px auto;
+            max-width: 800px;
+        }
 
-    p {
-      max-width: 800px;
-      font-size: 1.2rem;
-      background: rgba(0,0,0,0.6);
-      padding: 20px;
-      border-radius: 10px;
-      line-height: 1.5;
-    }
-  </style>
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00ccff;
+        }
+
+        .message {
+            margin: 30px auto;
+            max-width: 600px;
+            background: rgba(0, 204, 255, 0.1);
+            border: 2px solid #00ccff;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 1.2em;
+            box-shadow: 0 0 15px #00ccff;
+        }
+
+        footer {
+            padding: 15px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+    </style>
 </head>
 <body>
 
-  <h1>✨ Presente Especial ✨</h1>
+    <header>
+        <h1>🎁 Um Presente Especial 🎁</h1>
+    </header>
 
-  <div class="video-container">
-    <!-- Substitui este link quando tiver o vídeo pronto -->
-    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Vídeo especial"></iframe>
-  </div>
+    <div class="video-container">
+        <!-- Quando tiver o vídeo pronto, substitui o link abaixo -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+    </div>
 
-  <p>
-    💌 Aqui vai entrar a tua mensagem especial para ela 💌
-  </p>
+    <div class="message">
+        <!-- Escreve a mensagem aqui -->
+        <p>Mensagem especial vai aqui...</p>
+    </div>
+
+    <footer>
+        Feito com ❤️ inspirado por Arcane (Jinx & Ekko)
+    </footer>
 
 </body>
-      </html>
+</html>
